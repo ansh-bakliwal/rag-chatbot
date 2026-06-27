@@ -1,0 +1,26 @@
+# PDF processing
+PyMuPDF==1.24.3
+pytesseract==0.3.10
+Pillow==10.3.0
+
+# chunking / tokenisation
+tiktoken==0.7.0
+
+# embeddings
+sentence-transformers==3.0.1
+torch==2.3.0
+
+# vector database
+chromadb==0.5.3
+
+# LLM providers (pick whichever you use)
+groq==0.9.0
+requests==2.32.3
+
+# web UI
+streamlit==1.36.0
+
+# utilities
+python-dotenv==1.0.1
+tqdm==4.66.4
+numpy==1.26.4

@@ -1,0 +1,37 @@
+# secrets
+.env
+
+# vector database (can be very large — regenerate from PDFs)
+data/chroma_db/
+!data/chroma_db/.gitkeep
+
+# PDFs — don't commit large binary files
+data/pdfs/
+!data/pdfs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# logs
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# sentence-transformers cache (large model weights)
+# they are stored in ~/.cache/huggingface by default, not here
